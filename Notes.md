@@ -22,4 +22,5 @@
 - git add <Filename> - adds a file and its changes to staging. 
 - git commit - create a saved state
 	- -m "(message)" - add a PROFFESSIONAL commit message
-
+- git init - initialized a new local repository
+- gir log - display the history of commits ro the terinal
